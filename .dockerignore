@@ -1,0 +1,16 @@
+.git
+.github
+.gitignore
+.env
+.env.*
+!.env.example
+node_modules
+vendor
+storage/*.key
+docker-compose*.yml
+Dockerfile
+.dockerignore
+.editorconfig
+.styleci.yml
+phpunit.xml
+tests
